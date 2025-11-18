@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/txtEstadoBarrera"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingBottom="30dp"
+        android:text="Estado actual: CERRADA"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnAbrirBarrera"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ABRIR BARRERA"
+        android:padding="16dp"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="#32BA37"/>
+
+    <Button
+        android:id="@+id/btnCerrarBarrera"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CERRAR BARRERA"
+        android:padding="16dp"
+        android:backgroundTint="#BF1A1A"/>
+
+</LinearLayout>
